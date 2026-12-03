@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments & build artifacts
+.env
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Generated runtime data & databases
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.jsonl
+*.wk4
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
